@@ -13,6 +13,7 @@ const env = {
   CODEX_INPUT_DATA_DIR: join(data, 'data'),
 }
 const tests = [
+  ["node", "test/input-route-reminder-test.mjs"],
   ["powershell.exe", "-NoLogo", "-NoProfile", "-File", "test/tooltip-render-test.ps1"],
   ["node", "test/asset-paths-test.mjs"],
   ["node", "test/presentation-test.mjs"],

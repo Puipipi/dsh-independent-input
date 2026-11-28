@@ -24,7 +24,7 @@ codex plugin add dsh-independent-input@dsh-independent-input-local
 codex plugin list --json
 ```
 
-Follow the Codex hook trust and refresh prompts. When upgrading from protocol v2, let existing owners and waiters finish before starting the new runtime. Check runtime and coordinator versions after refresh. The input hook supplies routing guidance. Desktop actions still require user authorization.
+Follow the Codex hook trust and refresh prompts. When upgrading from protocol v2, let existing owners and waiters finish before starting the new runtime. Check runtime and coordinator versions after refresh. The optional input hook supplies routing guidance only before a `begin` call to this plugin’s MCP tool. Read-only calls and other tools receive no reminder. Desktop actions still require user authorization.
 
 ## Verification
 

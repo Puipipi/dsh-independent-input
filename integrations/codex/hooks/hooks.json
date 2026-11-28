@@ -1,11 +1,11 @@
 {
   "hooks": {
-    "UserPromptSubmit": [{
+    "PreToolUse": [{
+      "matcher": "^mcp__independent_input__independent_input$",
       "hooks": [{
         "type": "command",
         "command": "node \"${PLUGIN_ROOT}/scripts/input-route-reminder.mjs\"",
-        "timeout": 5,
-        "additionalContextLimit": 1000
+        "timeout": 5
       }]
     }]
   }
